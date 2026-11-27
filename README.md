@@ -1,8 +1,8 @@
 # THE FRIDAY GLOBE — 27 November 2026
 
-[![competition](https://make.fun/bounty/news-image-20261127/badge/competition)](https://make.fun/bounty/news-image-20261127)
-[![rank](https://make.fun/bounty/news-image-20261127/badge/rank)](https://make.fun/bounty/news-image-20261127)
-[![reward](https://make.fun/bounty/news-image-20261127/badge/reward)](https://make.fun/bounty/news-image-20261127)
+[![competition](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/anaughtyboy/makefun-news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261127/anaughtyboy/makefun-news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 Entry for the [make.fun news-image-20261127](https://make.fun/bounty/news-image-20261127) competition: a newspaper front page summing up Friday 27 November 2026.
 
